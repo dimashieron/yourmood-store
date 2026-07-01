@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>yourmood — Joki Tugas</title>
+<meta name="description" content="Jasa joki tugas yourmood: ketik dokumen, PPT, formatting, CV, karya tulis, dan desain. Rapi, cepat, terpercaya.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" aria-label="yourmood — beranda">
+      <img src="assets/logo-trimmed.png" alt="yourmood" class="brand-logo">
+    </a>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html" class="nav-link">Akun Premium</a>
+      <a href="joki-tugas.html" class="nav-link nav-active">Joki Tugas</a>
+      <a href="jasa-website.html" class="nav-link">Jasa Website</a>
+    </nav>
+
+    <div class="search-wrap">
+      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input
+        id="searchInput"
+        type="text"
+        inputmode="search"
+        autocomplete="off"
+        placeholder="Cari layanan, misal: CV, PPT, Makalah..."
+        aria-label="Cari layanan">
+      <button id="clearSearch" class="clear-btn" type="button" aria-label="Hapus pencarian" hidden>&times;</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="dashboard" aria-label="Ringkasan joki tugas">
+    <div class="dashboard-inner">
+      <div class="joki-hero">
+        <div class="joki-hero-text">
+          <p class="eyebrow">JOKI TUGAS</p>
+          <h1 class="joki-title">Rapi &middot; Cepat &middot; Terpercaya</h1>
+          <p class="joki-sub" id="jokiCount">Memuat layanan...</p>
+        </div>
+        <a class="wa-button" id="waHero" href="#" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.33 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2zm5.8 14.14c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.29-3.42-.71-2.9-1.2-4.76-4.13-4.9-4.32-.14-.19-1.17-1.55-1.17-2.96 0-1.4.74-2.09 1-2.38.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.83 2 .9 2.14.07.15.12.32.02.51-.1.19-.15.31-.3.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.93.29.15.48.22.55.34.07.13.07.75-.17 1.43z"/></svg>
+          Chat admin
+        </a>
+      </div>
+
+      <div class="trust-grid" id="trustGrid"><!-- injected --></div>
+    </div>
+  </section>
+
+  <section class="catalog" aria-label="Daftar layanan joki tugas">
+    <div class="catalog-inner" id="jokiRoot"><!-- injected --></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <p class="empty-title">Belum ketemu layanannya</p>
+      <p class="empty-sub">Coba kata kunci lain, atau tanyakan langsung ke admin.</p>
+      <button id="resetFilters" class="reset-btn" type="button">Reset pencarian</button>
+    </div>
+
+    <p class="joki-footnote" id="jokiCatatan"></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <img src="assets/logo-trimmed.png" alt="yourmood" class="footer-logo">
+  <p>Joki tugas &middot; harga dapat menyesuaikan kondisi & tingkat kesulitan tugas</p>
+</footer>
+
+<script src="js/joki.js" defer></script>
+</body>
+</html>

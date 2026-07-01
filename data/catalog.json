@@ -1,0 +1,1191 @@
+{
+  "updated": "2026-07-01",
+  "categories": [
+    {
+      "nama": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "jumlah": 19
+    },
+    {
+      "nama": "Musik & Audio",
+      "mood": "Chill",
+      "emoji": "headphones",
+      "jumlah": 2
+    },
+    {
+      "nama": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "jumlah": 9
+    },
+    {
+      "nama": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "jumlah": 5
+    },
+    {
+      "nama": "Baca & Cerita",
+      "mood": "Tenang",
+      "emoji": "book",
+      "jumlah": 2
+    },
+    {
+      "nama": "Media Sosial",
+      "mood": "Eksis",
+      "emoji": "bird",
+      "jumlah": 1
+    }
+  ],
+  "products": [
+    {
+      "produk": "Netflix",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Sharing 1P2U",
+          "items": [
+            {
+              "durasi": "3 Hari",
+              "harga": 12000
+            },
+            {
+              "durasi": "7 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 25000
+            }
+          ]
+        },
+        {
+          "nama": "Sharing 1P1U",
+          "items": [
+            {
+              "durasi": "3 Hari",
+              "harga": 13000
+            },
+            {
+              "durasi": "7 Hari",
+              "harga": 16000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 35000
+            }
+          ]
+        },
+        {
+          "nama": "Semi Private",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 22000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 35000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 170000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Spotify",
+      "kategori": "Musik & Audio",
+      "mood": "Chill",
+      "emoji": "headphones",
+      "hargaMulai": 18000,
+      "paket": [
+        {
+          "nama": "Individual",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            },
+            {
+              "durasi": "3 Bulan",
+              "harga": 23000
+            }
+          ]
+        },
+        {
+          "nama": "Individual FullGar",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 22000
+            },
+            {
+              "durasi": "3 Bulan",
+              "harga": 35000
+            }
+          ]
+        },
+        {
+          "nama": "Family FullGar",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 25000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "YouTube",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Family",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            }
+          ]
+        },
+        {
+          "nama": "Family Head",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        },
+        {
+          "nama": "Individual",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 20000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Disney+",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 15000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "3 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "7 Hari",
+              "harga": 20000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 30000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "3 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "7 Hari",
+              "harga": 20000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "CapCut",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 12000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "6 Bulan",
+              "harga": 42000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 85000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Canva",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 8000,
+      "paket": [
+        {
+          "nama": "Member",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 8000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 9000
+            },
+            {
+              "durasi": "6 Bulan",
+              "harga": 15000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 18000
+            }
+          ]
+        },
+        {
+          "nama": "Admin",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        },
+        {
+          "nama": "Owner",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "ChatGPT",
+      "kategori": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "hargaMulai": 18000,
+      "paket": [
+        {
+          "nama": "GO",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 20000
+            }
+          ]
+        },
+        {
+          "nama": "Plus",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            }
+          ]
+        },
+        {
+          "nama": "Plus FullGar",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 25000
+            }
+          ]
+        },
+        {
+          "nama": "Bisnis Head",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Amazon Prime",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 25000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "iQIYI Standar",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 22000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 40000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "iQIYI Premium",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 13000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 13000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 25000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 42000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "WeTV",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 14000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 14000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 35000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 38000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Vidio Mobile",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 24000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 24000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 35000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Vidio All Device",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 30000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 30000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 45000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "VIU",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 10000,
+      "paket": [
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 10000
+            },
+            {
+              "durasi": "6 Bulan",
+              "harga": 18000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 20000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "HBO",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 14000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "3 Hari",
+              "harga": 14000
+            },
+            {
+              "durasi": "7 Hari",
+              "harga": 17000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            }
+          ]
+        },
+        {
+          "nama": "Standar",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 20000
+            }
+          ]
+        },
+        {
+          "nama": "Ultimate",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 17000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 28000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Vision+",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 20000,
+      "paket": [
+        {
+          "nama": "Sharing (PayTV)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 20000
+            }
+          ]
+        },
+        {
+          "nama": "Sharing (PayTV + beIN)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 27000
+            }
+          ]
+        },
+        {
+          "nama": "Sharing (SportTV)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 30000
+            }
+          ]
+        },
+        {
+          "nama": "Private (PayTV)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 32000
+            }
+          ]
+        },
+        {
+          "nama": "Private (PayTV + beIN)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 40000
+            }
+          ]
+        },
+        {
+          "nama": "Private (SportTV)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 45000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Bstation",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 14000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 14000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Crunchyroll",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 25000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 25000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 38000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Apple Music",
+      "kategori": "Musik & Audio",
+      "mood": "Chill",
+      "emoji": "headphones",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Family Plan",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            }
+          ]
+        },
+        {
+          "nama": "Family Head",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            }
+          ]
+        },
+        {
+          "nama": "Via iMessage",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            }
+          ]
+        },
+        {
+          "nama": "Via Giftcard",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 38000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Grammarly",
+      "kategori": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "hargaMulai": 22000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Microsoft 365",
+      "kategori": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "hargaMulai": 15000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Perplexity AI",
+      "kategori": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "hargaMulai": 15000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Scribd",
+      "kategori": "Baca & Cerita",
+      "mood": "Tenang",
+      "emoji": "book",
+      "hargaMulai": 14000,
+      "paket": [
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 14000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "ibis Paint",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 22000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Alight Motion",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 12000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "PicsArt",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 10000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 10000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "OldRoll",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 24000,
+      "paket": [
+        {
+          "nama": "Lifetime",
+          "items": [
+            {
+              "durasi": "Lifetime",
+              "harga": 24000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "DazzCam",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 32000,
+      "paket": [
+        {
+          "nama": "Lifetime",
+          "items": [
+            {
+              "durasi": "Lifetime",
+              "harga": 32000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Polar",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 24000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 24000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Mango TV",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 15000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Youku",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 12000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 12000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 22000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Meitu",
+      "kategori": "Desain & Editing",
+      "mood": "Kreatif",
+      "emoji": "palette",
+      "hargaMulai": 25000,
+      "paket": [
+        {
+          "nama": "Sharing (iOS)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 25000
+            }
+          ]
+        },
+        {
+          "nama": "Private",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 30000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Wattpad",
+      "kategori": "Baca & Cerita",
+      "mood": "Tenang",
+      "emoji": "book",
+      "hargaMulai": 11000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 11000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 15000
+            },
+            {
+              "durasi": "1 Tahun",
+              "harga": 32000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "DramaBox",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 18000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 18000
+            },
+            {
+              "durasi": "6 Bulan",
+              "harga": 50000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Brainly Plus",
+      "kategori": "AI & Produktivitas",
+      "mood": "Fokus",
+      "emoji": "bolt",
+      "hargaMulai": 20000,
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "1 Tahun",
+              "harga": 20000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Wink",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 28000,
+      "paket": [
+        {
+          "nama": "Sharing (iOS)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 30000
+            }
+          ]
+        },
+        {
+          "nama": "Sharing (Android)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 30000
+            }
+          ]
+        },
+        {
+          "nama": "Private (iOS)",
+          "items": [
+            {
+              "durasi": "7 Hari",
+              "harga": 40000
+            },
+            {
+              "durasi": "30 Hari",
+              "harga": 75000
+            }
+          ]
+        },
+        {
+          "nama": "Private (Android)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 28000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "Loklok",
+      "kategori": "Streaming & Hiburan",
+      "mood": "Santai",
+      "emoji": "popcorn",
+      "hargaMulai": 28000,
+      "paket": [
+        {
+          "nama": "Sharing (Basic 3 User)",
+          "items": [
+            {
+              "durasi": "30 Hari",
+              "harga": 28000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "produk": "X Premium",
+      "kategori": "Media Sosial",
+      "mood": "Eksis",
+      "emoji": "bird",
+      "hargaMulai": 180000,
+      "fitur": [
+        "Centang biru terverifikasi",
+        "Edit postingan setelah publish",
+        "Postingan panjang hingga 25.000 karakter",
+        "Upload video durasi lebih panjang",
+        "Iklan di timeline jauh lebih sedikit",
+        "Prioritas balasan & jangkauan lebih luas",
+        "Akses fitur AI Grok"
+      ],
+      "paket": [
+        {
+          "nama": "Sharing",
+          "items": [
+            {
+              "durasi": "3 Bulan",
+              "harga": 180000
+            },
+            {
+              "durasi": "6 Bulan",
+              "harga": 200000
+            },
+            {
+              "durasi": "12 Bulan",
+              "harga": 250000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

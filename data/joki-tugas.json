@@ -1,0 +1,86 @@
+{
+  "kontak": {
+    "label": "0851 7153 3108",
+    "wa": "6285171533108"
+  },
+  "catatan": "Harga dapat menyesuaikan kondisi & tingkat kesulitan tugas",
+  "keunggulan": [
+    { "judul": "Aman & Terpercaya", "icon": "shield" },
+    { "judul": "Hasil Rapi & Berkualitas", "icon": "check" },
+    { "judul": "Tepat Waktu", "icon": "clock" },
+    { "judul": "Bisa Diskusi Sesuai Kebutuhan", "icon": "chat" },
+    { "judul": "Bisa Revisi", "icon": "refresh" },
+    { "judul": "Harga Bisa Nego", "icon": "tag" }
+  ],
+  "kategori": [
+    {
+      "nama": "Ketik & Dokumen",
+      "icon": "pencil",
+      "item": [
+        { "nama": "Ketik ulang (foto, PDF, tulisan tangan, dll.)", "harga": "Rp2.000/lembar" },
+        { "nama": "Ketik & rapihin", "harga": "Rp2.000/lembar" },
+        { "nama": "Microsoft Word", "harga": "Rp2.000/halaman" },
+        { "nama": "Transkrip audio/video", "harga": "Rp1.500/menit" },
+        { "nama": "Cheat sheet", "harga": "Rp7.000/halaman" },
+        { "nama": "Translate ID \u21c4 EN", "harga": "Rp10.000" }
+      ]
+    },
+    {
+      "nama": "Presentasi (PPT)",
+      "icon": "presentation",
+      "item": [
+        { "nama": "Edit template PPT", "harga": "Rp1.000/slide" },
+        { "nama": "Buat PPT dari materi customer", "harga": "Rp2.500/slide" },
+        { "nama": "Buat PPT dari nol (materi dari joki)", "harga": "Rp4.000/slide" }
+      ],
+      "highlight": {
+        "label": "Rekomendasi",
+        "judul": "PPT Sidang (desain + revisi)",
+        "sub": "Mulai dari",
+        "harga": "Rp40.000"
+      }
+    },
+    {
+      "nama": "Formatting Dokumen",
+      "icon": "format",
+      "item": [
+        { "nama": "Nomor halaman", "harga": "Rp500/5 halaman" },
+        { "nama": "Daftar isi", "harga": "Rp4.000" },
+        { "nama": "Daftar gambar", "harga": "Rp4.000" },
+        { "nama": "Daftar tabel", "harga": "Rp4.000" },
+        { "nama": "Daftar lampiran", "harga": "Rp4.000" },
+        { "nama": "Margin", "harga": "Rp2.000" },
+        { "nama": "Spasi", "harga": "Rp3.000" },
+        { "nama": "Editing (Typo & EYD)", "harga": "Rp5.000/halaman" }
+      ]
+    },
+    {
+      "nama": "CV",
+      "icon": "profile",
+      "item": [
+        { "nama": "CV ATS (Bahasa Indonesia)", "harga": "Rp8.000" },
+        { "nama": "CV ATS (English)", "harga": "Rp15.000" },
+        { "nama": "CV Creative (Bahasa Indonesia)", "harga": "Rp10.000" },
+        { "nama": "CV Creative (English)", "harga": "Rp17.000" }
+      ]
+    },
+    {
+      "nama": "Karya Tulis",
+      "icon": "book",
+      "item": [
+        { "nama": "Makalah", "harga": "Rp4.000/halaman" },
+        { "nama": "Laporan Praktikum (Laprak)", "harga": "Rp2.000/halaman" },
+        { "nama": "Laporan Magang", "harga": "Rp3.000/halaman" },
+        { "nama": "Artikel", "harga": "Mulai Rp45.000" }
+      ]
+    },
+    {
+      "nama": "Desain",
+      "icon": "palette",
+      "item": [
+        { "nama": "Banner", "harga": "Rp7.000" },
+        { "nama": "Desain lainnya", "harga": "Hubungi kami" }
+      ]
+    }
+  ]
+}
